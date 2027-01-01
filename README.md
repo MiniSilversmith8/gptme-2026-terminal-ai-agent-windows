@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="gptme 2026 logo" width="96"></p>
 <h1 align="center">gptme 2026</h1>
 <p align="center">Personal AI agent that runs anywhere a terminal runs: shell, Python, files, browser, vision and subagents on your own model and your own machine</p>
+<p align="center"><b>gptme 2026 0.41.3 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -209,6 +210,14 @@ Run uv tool upgrade gptme or pipx upgrade gptme, or repeat the install script, w
 Both are the official images from the project media set at gptme.org/media/screenshots: tui.png shows gptme-tui with a request to write and test fib.py, the saved file notice and the printed Fibonacci numbers, and webui.png shows the web UI with the same Fibonacci conversation and its Python code block. OCR was used to confirm the contents before publishing.
 
 </details>
+
+<details>
+<summary>Where can I download gptme 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the gptme 2026 0.41.3 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: gptme 2026 free download, gptme 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
